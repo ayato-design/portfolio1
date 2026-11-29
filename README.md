@@ -45,6 +45,7 @@
 - HTML5 Dotcor
 - WEBデザインMATOME
 - SACOCHAN-DESIGN.COM
+- Font Awesome
 
 ## 参考デザイン
 住民AI 渋谷 みらい｜YOU MAKE SHIBUYA
