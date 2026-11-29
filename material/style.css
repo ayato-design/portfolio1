@@ -338,7 +338,7 @@ footer {
         border-bottom: 1px solid #000000;
         padding: 10px;
     }
-    .sm_nav_menu li::before {
+    .sm_nav_menu li a::before {
         position: absolute;
         right: 8%;
         font-family: "FontAwesome";
