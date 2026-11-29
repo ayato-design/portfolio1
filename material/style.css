@@ -4,6 +4,9 @@
 /* GoogleFonts */
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Orbitron:wght@400..900&display=swap');
 
+/* Font Awesome */
+@import url('https://use.fontawesome.com/releases/v7.3.0/css/all.css');
+
 /* 全体 */
 body {
     font-size: 14px;
@@ -292,12 +295,12 @@ footer {
     .sm_nav_open[aria-expanded="true"] span::before {
         bottom: 0;
         transform: rotate(45deg);
-        background: #FFFFFF;
+        background: #000000;
     }
     .sm_nav_open[aria-expanded="true"] span::after {
         top: 0;
         transform: rotate(-45deg);
-        background: #FFFFFF;
+        background: #000000;
     }
 
     /* メニュー本体（上からカットイン） */
@@ -322,18 +325,30 @@ footer {
     }
 
     /* 項目 */
+    .sm_nav h1 {
+        color: #000000;
+        padding: 10px 5% 30px 5%;
+    }
+    .sm_nav p {
+        color: #000000;
+        padding: 10px 5%;
+    }
     .sm_nav_menu {
         list-style: none;
-        margin: 100px 0 0;
+        position: relative;
         padding: 0 5%;
     }
     .sm_nav_menu li {
-        text-align: center;
-        border-top: 1px solid #000000;
-        padding: 10%;
-    }
-    .sm_nav_menu li:last-child { 
         border-bottom: 1px solid #000000;
+        padding: 10px;
+    }
+    .sm_nav_menu li::before {
+        position: absolute;
+        right: 8%;
+        font-family: "FontAwesome";
+        font-weight: 900;
+        content: '\f105';
+        color: #000000;
     }
     .sm_nav_menu a {
         color: #000000;
