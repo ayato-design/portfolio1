@@ -336,7 +336,6 @@ footer {
     }
     .sm_nav_menu li {
         border-bottom: 1px solid #000000;
-        padding: 10px;
     }
     .sm_nav_menu li a::before {
         position: absolute;
@@ -349,6 +348,14 @@ footer {
     .sm_nav_menu a {
         color: #000000;
         text-decoration: none;
+        display: block;
+        padding: 10px;
+    }
+    .sm_nav_menu a:hover {
+        background: #6B8F71;
+        color: #000000;
+        transition: background 1s;
+        opacity: 0.5;
     }
 
     /* ヒーローエリア */
